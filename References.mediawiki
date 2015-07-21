@@ -1,0 +1,3 @@
+I found an academic article on lattices in Knowledge Representation.  This had some similarities to what I had in mind for "george".  This was somewhere around 1995, I think.  Need to track this down and properly reference.
+
+I recently saw a nice [http://www.ted.com/speakers/fei_fei_li Ted talk by Fei-Fei Li of Stanford] about image recognition and classification.  The ideas in the project she describes are similar to what "george" should do, only with natural language instead of images.
